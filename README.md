@@ -65,6 +65,15 @@ python3 -m pip install -U carbonintensity
 
 <!-- links end -->
 
+## Credits
+
+Version 1.0.0 brought in work from the community:
+
+- [@jfparis](https://github.com/jfparis): the hourly forecast and the optimal low-carbon windows
+- [@alanmcgore](https://github.com/alanmcgore): the regional low-carbon generation percentage
+
+Thank you both!
+
 ## Licenses
 
 This work is based on the following:
